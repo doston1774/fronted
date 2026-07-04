@@ -1,0 +1,19 @@
+/*universal selektor*/
+* {
+    color: red;
+}
+/*element selektor*/
+h1 {
+    color: blue;
+}
+/*class selektor*/
+.heading-one {
+color: chartreuse;    
+}
+/*id selektor*/
+#heading-id {
+    color: blueviolet;
+    }
+    [disabled] {
+color: chocolate;
+    }

@@ -1,0 +1,70 @@
+bOdy {
+    font-family:"Bebas Neue", sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400px;
+    line-height: normal;
+    letter-spacing: 0.5px;
+    color: #000;
+    background-color: #FFF;
+}
+/* header */
+site-logo-img. {
+     height: 50px;
+     object-fit: cover;
+
+}
+.sitenav-list{
+    list-style: none;
+}
+.sitenav-link{
+        font-family:"Bebas Neue", sans-serif;
+    text-decoration: none;
+    color: #000;
+}
+.hero { background-color: skyblue;
+
+
+}
+
+.hero-heading {
+    font-size: 60px;
+}
+.btn{
+    text-decoration: none;
+}
+.hero-button{
+ color: #fff;   
+}
+
+
+
+.news-heading, .viloyatlar-heading {
+    font-size: 32px;
+    font-family:"Bebas Neue", sans-serif;
+}
+.news-list{
+    list-style: none;
+}
+.news-img {
+    height: 200px;
+    width: 400px;
+    object-fit: cover;
+}
+/* viloyatlar */
+.viloyatlar-list{
+list-style: none;
+}
+.viloyatlar-item{
+}
+.viloyatlar-link{
+            font-family:"Bebas Neue", sans-serif;
+font: size 24px;
+text-decoration: none;
+}
+.vvv {display: flex;
+    justify-content: space-between; /* Ustunlarni ekran bo'ylab teng taqsimlaydi */
+
+}
+
+

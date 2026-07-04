@@ -1,0 +1,46 @@
+.parent-1 {font-family:Trebuchet MS (sans-serif);
+
+}
+.css1-h1 {
+
+}
+
+
+
+
+
+/* .rasm{
+    height: 200px;
+    width: 400px;
+    /* fil>> contain....cover */
+    object-fit:contain; 
+}
+.parent-1 {
+background-color: antiquewhite; 
+/* umumiy orwqa fon */
+}
+.css1-h1 {
+font-family:monospace, 'Times New Roman', Times, serif;
+/* yozuv kurinishi */
+ font-size: 40px;
+ /* hajmi */
+ font-style: italic; 
+ /* yozuvni formati stili qiya*/
+ color: brown;
+ text-decoration: overline; 
+ /* tepasiga chiziq tortish */
+
+}
+a {
+text-decoration: none ; /*yozuvlarni oldi orqa tagidagi chiziqlarni olib tashlaydi*/
+}
+
+.css1-p{
+   text-decoration: none;
+line-height: 20px; 
+/* yozuvlar orasidagi balandlig distansiya*/
+ letter-spacing: 3px;
+ /* harbir yozuv orasidagi masofa */
+    font-weight: normal;
+    /* harflarni qalin ingichka normal qilish */
+} */
